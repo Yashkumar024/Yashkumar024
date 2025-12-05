@@ -24,7 +24,7 @@ I work across UX, Webflow, and Python, and I’m constantly learning by shipping
 
 ## 🛠️ Skills & Tools
 **Design:** Figma, Interaction design, UX research, prototyping  
-**Development:** Python, CLI tools, basic ML, Webflow, HTML/CSS  
+**Development:** Python, CLI tools, basic ML, Webflow, HTML/CSS, Javascript
 **Other:** Writing, structuring case studies, building clean PDFs  
 
 (Keeping this simple on purpose — no badge clutter.)
